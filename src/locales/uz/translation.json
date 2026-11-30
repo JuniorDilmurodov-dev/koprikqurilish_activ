@@ -104,7 +104,10 @@
       "toast": {
         "success": "Xabaringiz yuborildi!",
         "error": "Xabar yuborishda xatolik yuz berdi.",
-        "networkError": "Tarmoqda xatolik bor. Keyinroq urinib ko‘ring."
+        "networkError": "Tarmoqda xatolik bor. Keyinroq urinib ko‘ring.",
+        "phoneRequired": "Telefon raqamini kiriting.",
+        "phoneInvalid": "Telefon raqami noto‘g‘ri kiritilgan.",
+        "messageRequired": "Xabar matnini kiriting."
       },
       "network": {
         "title": "Korrupsiyaga qarshi kurashish komplaens nazorat boshqarmasi",
@@ -239,10 +242,8 @@
     "file12": "12-Ijro organi to‘g‘risida Nizom",
     "file13": "13-Kuzatuv kengashi to‘g‘risida Nizom"
   },
-
   "xizmatlar": {
     "title": "Xizmatlar",
-
     "menu1_title": "Texnika ijarasi",
     "menu1": {
       "title1": "Maxsus",
@@ -292,7 +293,6 @@
     "menu2_title": "Laboratoriya xizmatlari",
     "menu3_title": "Loyiha-smeta xizmatlari"
   },
-
   "texnika": {
     "item1": {
       "name": "ZOOMLION QY35V532",
@@ -395,7 +395,6 @@
       "desc": "8 o'qli gidravlik modul tirkama, o'ta og'ir yuklar tashish uchun, har bir o'q 45 t yuk ko'taradi"
     }
   },
-
   "texnikaSingle": {
     "item1": {
       "name": "ZOOMLION QY35V532",
@@ -406,7 +405,6 @@
       "feature4": "Keng ko'rinishli operator kabinasi",
       "feature5": "3 o'qli maxsus shassi"
     },
-
     "item2": {
       "name": "SANY STC-500",
       "desc": "SANY STC-500 — 50 tonnalik yuk ko'taruvchi avtokran. 42.5 m asosiy stela va 16 m qo'shimcha stela. Yuk qaytargich va doimiy quvvat nazorat tizimi bilan jihozlangan. Rang-barang LCD ekran yuk yuklanishi, stela uzunligi va burchagi haqida ma'lumot ko'rsatadi.",
@@ -416,7 +414,6 @@
       "feature4": "Doimiy quvvat nazorat tizimi",
       "feature5": "360° aylanish, 2 r/min"
     },
-
     "item3": {
       "name": "ZOOMLION QY55V532.2",
       "desc": "ZOOMLION QY55V532.2 — 55 tonnalik güçlü avtokran. 43 m asosiy stela va 16 m luffing jib bilan murakkab ob'ektlarda baland va og'ir yuklar uchun ishlatiladi. 32 m maksimal yetish radiusi, qurilish maydonlarida universal qo'llaniladi.",
@@ -435,7 +432,6 @@
       "feature4": "Zamonaviy LICCON boshqaruv",
       "feature5": "Keng barqarorlikli shassi"
     },
-
     "item5": {
       "name": "SANY STC-1600",
       "desc": "SANY STC-1600 — 160 tonnalik yuqori quvvatli avtokran. Industrial va infrastruktura loyihalarida og'ir yuklar bilan ishlash uchun mo'ljallangan, kuchli gidravlik tizim va barqarorlik tizimi bilan jihozlangan.",
@@ -445,7 +441,6 @@
       "feature4": "Raqamli yuk monitoring",
       "feature5": "Barcha yo'l sharoitida ishlash"
     },
-
     "item6": {
       "name": "SANY SAC-1800",
       "desc": "SANY SAC-1800 — 180 tonnalik all-terrain kran, barcha yo'l qoplamalarida ishlashga moslashtirilgan. Noyob va murakkab loyihalar uchun ideal, kuchli ko'tarish quvvati va moslashuvchan shassi tizimi.",
@@ -455,7 +450,6 @@
       "feature4": "Kuchli asosiy va yordamchi winch",
       "feature5": "Zamonaviy xavfsizlik monitori"
     },
-
     "item7": {
       "name": "DAEWOO Novus (45m)",
       "desc": "DAEWOO Novus 45 metrli avtominora — shahar qurilishida elektr liniyalari, kommunikatsiyalar o'tkazish va baland balandlikdagi texnik ishlar uchun. Keng ishchi platformasi bilan xavfsiz ishlash imkonini beradi.",
@@ -465,7 +459,6 @@
       "feature4": "360° aylanadigan basket",
       "feature5": "Xavfsizlik to'siqli tizim"
     },
-
     "item8": {
       "name": "DONGFENG (30m)",
       "desc": "DONGFENG 30 metrli avtominora, elektr tarmoqlari va baland balandlikdagi texnik ko'rik ishlari uchun qulay. Shahar sharoitida tor ko'chalarda ham osongina manevrlanadi.",
@@ -475,7 +468,6 @@
       "feature4": "Kompakt o'lchamlar",
       "feature5": "Tezkor o'rnatish tizimi"
     },
-
     "item9": {
       "name": "JAC XCMG (25m)",
       "desc": "JAC XCMG 25 metrli yengil avtominora, shahar kommunal xizmatlari, ko'kalamzorlashtirish va texnik ko'riklar uchun mos. Ixcham o'lchamlar va yuqori manevr qobiliyati bilan ajralib turadi.",
@@ -485,7 +477,6 @@
       "feature4": "Tezkor joylashish tizimi",
       "feature5": "Keng platforma"
     },
-
     "item10": {
       "name": "HOWO SINOTRUK maxsus",
       "desc": "HOWO SINOTRUK maxsus avtominora, tor joylarda va murakkab sharoitlarda ham samarali ishlashga moslashtirilgan. Kuchli diesel dvigateli va gidravlik tizimi bilan ishonchli ishlaydi.",
@@ -504,7 +495,6 @@
       "feature4": "O'z-o'zini yig'ish funksiyasi",
       "feature5": "117.5 t·m ko'tarish momenti"
     },
-
     "item12": {
       "name": "SANY SCC550TB",
       "desc": "SANY SCC550TB — 55 tonnalik teleskopik zanjirlı kran, katta qurilish maydonlarida og'ir yuklar bilan ishlash uchun.",
@@ -514,7 +504,6 @@
       "feature4": "Tezkor yig'ish va demontaj",
       "feature5": "Kuchli gidravlik winch"
     },
-
     "item13": {
       "name": "SANY SCC1350A-1",
       "desc": "SANY SCC1350A-1 — 135 tonnalik panjara stelalı zanjirlı kran, industrial va katta infrastruktura loyihalarida ishlatiladi.",
@@ -524,7 +513,6 @@
       "feature4": "Kuchli Cummins dvigateli",
       "feature5": "Real-vaqt monitoring tizimi"
     },
-
     "item14": {
       "name": "LIEBHERR LTR 1220",
       "desc": "LIEBHERR LTR 1220 — 220 tonnalik teleskopik zanjirlı kran. Shamol turbinalari va sanoat inshootlari uchun ideal.",
@@ -534,7 +522,6 @@
       "feature4": "LICCON 2 boshqaruv tizimi",
       "feature5": "Gidravlik kengayadigan zanjir eni"
     },
-
     "item15": {
       "name": "LIEBHERR HS 855 HD",
       "desc": "LIEBHERR HS 855 HD — ko'p funksiyali zanjirlı kran, qoziq qoqish va qazish ishlarida universal qo'llaniladi.",
@@ -544,7 +531,6 @@
       "feature4": "Yuqori stabillik",
       "feature5": "Oson transport va yig'ish"
     },
-
     "item16": {
       "name": "Bauer BG 36",
       "desc": "Bauer BG 36 — rotatsion burg'ilovchi texnika qurilma. Qattiq va murakkab gruntlarda ishlash uchun mo'ljallangan.",
@@ -554,7 +540,6 @@
       "feature4": "B-Tronic boshqaruv",
       "feature5": "Zanjirlı yurish tizimi"
     },
-
     "item17": {
       "name": "LIEBHERR LB 36-410",
       "desc": "LIEBHERR LB 36-410 — og'ir poydevor ishlar uchun burg'ilovchi qurilma. 88 m gacha chuqurlikda ishlaydi.",
@@ -564,7 +549,6 @@
       "feature4": "390 kW Liebherr dvigateli",
       "feature5": "Kelly va CFA tizimi"
     },
-
     "item18": {
       "name": "Zanjirlı yamobur HDR-200",
       "desc": "Zanjirlı mexanik yamobur HDR-200 kommunikatsiya liniyalari va elektr tirgaklari uchun mo'ljallangan.",
@@ -574,7 +558,6 @@
       "feature4": "Gidravlik burg'ulash boshi",
       "feature5": "Tez ishga tushirish"
     },
-
     "item19": {
       "name": "Kopёr uskunasi SP-49",
       "desc": "SP-49 klassik kopёr uskuna, qoziqlarni zamin ostiga siqib kirish uchun ishlatiladi.",
@@ -584,7 +567,6 @@
       "feature4": "Uzoq xizmat muddati",
       "feature5": "Oson texnik xizmat"
     },
-
     "item20": {
       "name": "Bauer Woltman PVE 5021",
       "desc": "Bauer Woltman PVE 5021 — vibratsion qoziq qoqish mashinasi. Port va ko'prik qurilishi uchun samarali.",
@@ -594,7 +576,6 @@
       "feature4": "Aniq chuqurlik nazorati",
       "feature5": "Kuchli gidravlik tizim"
     },
-
     "item21": {
       "name": "LIEBHERR LRH 100",
       "desc": "LIEBHERR LRH 100 — gidravlik qoziq qoqish va burg'ulash qurilmasi.",
@@ -604,7 +585,6 @@
       "feature4": "Zanjirlı barqarorlik",
       "feature5": "Ko'p funksiyali ishlash"
     },
-
     "item22": {
       "name": "RTG RM 20",
       "desc": "RTG RM 20 — zarba va rotatsion burg'ulash tizimli qoziq qoqish qurilmasi.",
@@ -614,7 +594,6 @@
       "feature4": "Tez ko'chirish",
       "feature5": "Raqamli chuqurlik nazorati"
     },
-
     "item23": {
       "name": "HAUSHERR HSB 3000",
       "desc": "HAUSHERR HSB 3000 — og'ir sinfli burg'ulash uskuna tizimi.",
@@ -624,7 +603,6 @@
       "feature4": "Gidravlik kuch tizimi",
       "feature5": "Zanjirlı yurish"
     },
-
     "item24": {
       "name": "VOLVO tyagach",
       "desc": "VOLVO o'zi tortuvchi tyagach — og'ir yukli tirkamalar uchun mo'ljallangan.",
@@ -634,7 +612,6 @@
       "feature4": "Avtomatik transmissiya",
       "feature5": "Zamonaviy xavfsizlik tizimi"
     },
-
     "item25": {
       "name": "GOLDHOFER THP SL 8",
       "desc": "GOLDHOFER THP SL 8 — 8 o'qli gidravlik modul tirkama, o'ta og'ir yuklar tashish uchun.",
@@ -645,14 +622,12 @@
       "feature5": "Og'ir sanoat uchun"
     }
   },
-
   "boshqaruv_kodeksi": {
     "title": "14-Ilova Korporativ qoidalar",
     "download_desc": "Korporativ boshqaruv kodeksi hujjatini yuklab oling.",
     "download_desc1": "PDF formatdagi rasmiy hujjat. Yuklab olib offline foydalanishingiz mumkin. ",
     "download_text": "Yuklab olish"
   },
-
   "executiveBoard": {
     "title": "Ijroiya organi",
     "subtitle": "“Ko‘prikqurilish” aksiyadorlik jamiyatining ijroiya organi",
@@ -776,7 +751,6 @@
   "zokirovBatir": "Zokirov Batir Irkinovich",
   "mamatovOdiljon": "Mamatov Odiljon Abdug‘aprovich",
   "maxamatovZafar": "Maxamatov Zafar Ergashboyevich",
-
   "vacancy": {
     "title_name": "Ish tavsifi",
     "job_title1": "Ishchi xodimlar",
@@ -888,7 +862,6 @@
       "aloqa": "(71) 203-26-26 (ichki 1009 yoki 1027)",
       "pochta": "koprikqurilishaj2@gmail.com"
     },
-
     "job5": {
       "company": "Qurilishni mexanizatsiyalashtirish, energetika va mehnat muhofazasi boshqarmasi",
       "title": "Yetakchi energetik",
@@ -908,7 +881,6 @@
         "req5": "Mas’uliyatlilik, tahliliy fikrlash va jamoada ishlash ko‘nikmasi"
       }
     },
-
     "job6": {
       "company": "Ko'prikqurilishbutlash MCHJ",
       "title": "Energetik (Obyekt va ishlab chiqarish bazalari bo'yicha)",
@@ -961,7 +933,6 @@
       },
       "salary": "Shtatlar jadvaliga muvofiq"
     },
-
     "modal": {
       "name": "Ism",
       "namePlaceholder": "Ismingizni kiriting",
@@ -986,7 +957,6 @@
       "submitBtn": "Yuborish"
     }
   },
-
   "company1": "\"1-Ko‘prikqurilish otryadi\" MChJ",
   "company2": "\"Ko‘prikqurilishbutlash\" MChJ",
   "company3": "\"Ko‘prikqurilishloyiha\" MChJ",
@@ -996,10 +966,8 @@
   "company7": "\"Ko‘prikqurilishta'mirlash direksiyasi\" MChJ",
   "company8": "\"Maxsus temir-beton buyumlari va konstruksiyalarini ishlab chiqarish zavodi\" MChJ",
   "company9": "\"Chinoz maxsus temir beton konstruksiyalari zavodi\" MChJ",
-
   "member4Name": "Yaqubov Nodirbek Gulmuradovich",
   "member4Position": "O‘zbekiston Respublikasi Davlat aktivlarini boshqarish agentligi boshqarma boshlig‘i o‘rinbosari",
-
   "member5Name": "Valiyeva Nasiba Xadiyatullayevna",
   "member5Position": "Biznes va tadbirkorlik oliy maktabi katta o‘qituvchisi (mustaqil a'zo)",
   "yil_yakuni_2025": "2025 yil yakunlari bo'yicha qaror",
@@ -1008,5 +976,7 @@
   "kuzatuv_kengashi_raisi": "Kuzatuv kengashi raisi",
   "kuzatuv_kengashi_raisi_name": "Xidoyatov Sherzod Saidjonovich",
   "kuzatuv_kengashi_raisi_position": "O‘zbekiston Respublikasi Qurilish va uy-joy kommunal xo‘jaligi vaziri",
-  "kuzatuv_kengashi_members": "Kuzatuv kengashi a'zolari"
+  "kuzatuv_kengashi_members": "Kuzatuv kengashi a'zolari",
+  "new_version_text": "Saytimiz yangi versiyasi test rejimida ishga tushirildi!",
+  "new_version_btn": "Yangi versiyaga o'tish"
 }

@@ -102,7 +102,10 @@
       "toast": {
         "success": "Your message has been sent!",
         "error": "An error occurred while sending the message.",
-        "networkError": "Network error. Please try again later."
+        "networkError": "Network error. Please try again later.",
+        "phoneRequired": "Please enter your phone number.",
+        "phoneInvalid": "The phone number is invalid.",
+        "messageRequired": "Please enter the message text."
       },
       "network": {
         "title": "Compliance Control and Anti-Corruption Department",
@@ -202,7 +205,6 @@
         "desc": "Senior Lecturer at the Higher School of Business and Entrepreneurship (Independent Member)"
       }
     ],
-
     "new": {
       "qaror": "Download decisions and documents",
       "aksiyadorlik": "Members of the joint-stock company management",
@@ -218,7 +220,6 @@
     "pdf": "PDF document",
     "ruyhat": "Document List",
     "ruyhat_desc": "Available internal regulations for download",
-
     "file1": "Appendix 1 Code of Ethics",
     "file2": "Appendix 2 Anti-Corruption Policy",
     "file3": "Appendix 3 Conflict of Interest Regulation",
@@ -233,7 +234,6 @@
     "file12": "12-Regulation on the Executive Body",
     "file13": "13-Regulation on the Supervisory Board"
   },
-
   "xizmatlar": {
     "title": "Services",
     "menu1_title": "Equipment Rental",
@@ -285,7 +285,6 @@
     "menu2_title": "Laboratory Services",
     "menu3_title": "Design and Estimate Services"
   },
-
   "texnika": {
     "item1": {
       "name": "ZOOMLION QY35V532",
@@ -388,7 +387,6 @@
       "desc": "8-axle hydraulic modular trailer for transporting extremely heavy loads, each axle supports 45 tons"
     }
   },
-
   "texnikaSingle": {
     "item1": {
       "name": "ZOOMLION QY35V532",
@@ -399,7 +397,6 @@
       "feature4": "Wide-visibility operator cabin",
       "feature5": "3-axle special chassis"
     },
-
     "item2": {
       "name": "SANY STC-500",
       "desc": "SANY STC-500 is a 50-ton lifting truck crane. It features a 42.5 m main boom and a 16 m jib. Equipped with a load feedback and constant power control system. The colorful LCD display shows load weight, boom length, and angle information.",
@@ -409,7 +406,6 @@
       "feature4": "Constant power control system",
       "feature5": "360° rotation, 2 r/min"
     },
-
     "item3": {
       "name": "ZOOMLION QY55V532.2",
       "desc": "ZOOMLION QY55V532.2 is a powerful 55-ton truck crane. With a 43 m main boom and 16 m luffing jib, it is used for lifting heavy loads at great heights on complex construction sites. It has a maximum working radius of 32 m.",
@@ -419,7 +415,6 @@
       "feature4": "Powerful hydraulic system",
       "feature5": "Intelligent safety system"
     },
-
     "item4": {
       "name": "ZOOMLION ZTC-1500",
       "desc": "ZOOMLION ZTC-1500 is a 150-ton mega crane designed for high-rise buildings and large industrial construction projects. Its telescopic boom ensures accurate and safe operation even at high elevations.",
@@ -429,7 +424,6 @@
       "feature4": "Modern LICCON control",
       "feature5": "Wide stability chassis"
     },
-
     "item5": {
       "name": "SANY STC-1600",
       "desc": "SANY STC-1600 is a high-capacity 160-ton truck crane designed for heavy-duty industrial and infrastructure projects. Equipped with a powerful hydraulic and stability control system.",
@@ -439,7 +433,6 @@
       "feature4": "Digital load monitoring",
       "feature5": "All-road operating capability"
     },
-
     "item6": {
       "name": "SANY SAC-1800",
       "desc": "SANY SAC-1800 is a 180-ton all-terrain crane adapted for operation on all road surfaces. Ideal for unique and complex projects with high lifting capacity and a flexible chassis system.",
@@ -449,7 +442,6 @@
       "feature4": "Powerful main and auxiliary winch",
       "feature5": "Modern safety monitor"
     },
-
     "item7": {
       "name": "DAEWOO Novus (45m)",
       "desc": "DAEWOO Novus 45-meter aerial platform is designed for urban construction, electrical line installation, communication systems, and high-altitude maintenance work. Its spacious platform ensures safe operation.",
@@ -459,7 +451,6 @@
       "feature4": "360° rotating basket",
       "feature5": "Safety barrier system"
     },
-
     "item8": {
       "name": "DONGFENG (30m)",
       "desc": "DONGFENG 30-meter aerial platform is suitable for electrical network work and high-altitude technical inspections. It can easily maneuver through narrow city streets.",
@@ -469,7 +460,6 @@
       "feature4": "Compact dimensions",
       "feature5": "Quick deployment system"
     },
-
     "item9": {
       "name": "JAC XCMG (25m)",
       "desc": "JAC XCMG 25-meter lightweight aerial platform is ideal for municipal services, landscaping, and technical inspections. Known for its compact size and excellent maneuverability.",
@@ -479,7 +469,6 @@
       "feature4": "Quick positioning system",
       "feature5": "Wide platform"
     },
-
     "item10": {
       "name": "HOWO SINOTRUK Special",
       "desc": "HOWO SINOTRUK special aerial platform is adapted for efficient operation in tight and difficult conditions. It features a powerful diesel engine and reliable hydraulic system.",
@@ -489,7 +478,6 @@
       "feature4": "Hydraulic stabilizer",
       "feature5": "Wide-visibility cabin"
     },
-
     "item11": {
       "name": "SANY SCC350TB",
       "desc": "SANY SCC350TB is a 35-ton telescopic crawler crane. It has a maximum boom length of 31.5 m and a 13.7 m auxiliary boom. Provides unmatched stability and mobility on uneven terrain.",
@@ -499,7 +487,6 @@
       "feature4": "Self-assembly function",
       "feature5": "117.5 t·m lifting moment"
     },
-
     "item12": {
       "name": "SANY SCC550TB",
       "desc": "SANY SCC550TB is a 55-ton telescopic crawler crane designed for handling heavy loads on large construction sites.",
@@ -509,7 +496,6 @@
       "feature4": "Quick assembly and dismantling",
       "feature5": "Powerful hydraulic winch"
     },
-
     "item13": {
       "name": "SANY SCC1350A-1",
       "desc": "SANY SCC1350A-1 is a 135-ton lattice boom crawler crane used in industrial and large infrastructure projects.",
@@ -519,7 +505,6 @@
       "feature4": "Powerful Cummins engine",
       "feature5": "Real-time monitoring system"
     },
-
     "item14": {
       "name": "LIEBHERR LTR 1220",
       "desc": "LIEBHERR LTR 1220 is a 220-ton telescopic crawler crane. Ideal for wind turbine installation and industrial facilities.",
@@ -529,7 +514,6 @@
       "feature4": "LICCON 2 control system",
       "feature5": "Hydraulically extendable crawler width"
     },
-
     "item15": {
       "name": "LIEBHERR HS 855 HD",
       "desc": "LIEBHERR HS 855 HD is a multifunctional crawler crane widely used for pile driving and excavation works.",
@@ -539,7 +523,6 @@
       "feature4": "High stability",
       "feature5": "Easy transportation and assembly"
     },
-
     "item16": {
       "name": "Bauer BG 36",
       "desc": "Bauer BG 36 is a rotary drilling rig designed for operation in hard and complex soil conditions.",
@@ -549,7 +532,6 @@
       "feature4": "B-Tronic control",
       "feature5": "Crawler travel system"
     },
-
     "item17": {
       "name": "LIEBHERR LB 36-410",
       "desc": "LIEBHERR LB 36-410 is a drilling rig for heavy foundation works. It can operate at depths up to 88 m.",
@@ -559,7 +541,6 @@
       "feature4": "390 kW Liebherr engine",
       "feature5": "Kelly and CFA system"
     },
-
     "item18": {
       "name": "Crawler Auger HDR-200",
       "desc": "Crawler mechanical auger HDR-200 is designed for communication lines and electric pole installation works.",
@@ -569,7 +550,6 @@
       "feature4": "Hydraulic drilling head",
       "feature5": "Quick startup"
     },
-
     "item19": {
       "name": "Pile Driver SP-49",
       "desc": "SP-49 is a classic pile driving machine used for driving piles deep into the ground.",
@@ -579,7 +559,6 @@
       "feature4": "Long service life",
       "feature5": "Easy maintenance"
     },
-
     "item20": {
       "name": "Bauer Woltman PVE 5021",
       "desc": "Bauer Woltman PVE 5021 is a vibratory pile driving machine designed for port and bridge construction projects.",
@@ -589,7 +568,6 @@
       "feature4": "Precise depth control",
       "feature5": "Powerful hydraulic system"
     },
-
     "item21": {
       "name": "LIEBHERR LRH 100",
       "desc": "LIEBHERR LRH 100 is a hydraulic pile driving and drilling rig.",
@@ -599,7 +577,6 @@
       "feature4": "Crawler stability",
       "feature5": "Multifunctional operation"
     },
-
     "item22": {
       "name": "RTG RM 20",
       "desc": "RTG RM 20 is a pile driving machine with impact and rotary drilling systems.",
@@ -609,7 +586,6 @@
       "feature4": "Quick relocation",
       "feature5": "Digital depth control"
     },
-
     "item23": {
       "name": "HAUSHERR HSB 3000",
       "desc": "HAUSHERR HSB 3000 is a heavy-class drilling equipment system.",
@@ -619,7 +595,6 @@
       "feature4": "Hydraulic power system",
       "feature5": "Crawler travel system"
     },
-
     "item24": {
       "name": "VOLVO Tractor Unit",
       "desc": "VOLVO heavy-duty tractor unit is designed for transporting oversized and heavy trailers.",
@@ -629,7 +604,6 @@
       "feature4": "Automatic transmission",
       "feature5": "Modern safety system"
     },
-
     "item25": {
       "name": "GOLDHOFER THP SL 8",
       "desc": "GOLDHOFER THP SL 8 is an 8-axle hydraulic modular trailer designed for transporting extremely heavy loads.",
@@ -640,14 +614,12 @@
       "feature5": "Designed for heavy industry"
     }
   },
-
   "boshqaruv_kodeksi": {
     "title": "Appendix 14: Corporate Governance Rules",
     "download_desc": "Download the Corporate Governance Code document.",
     "download_desc1": "Official document in PDF format. You can download and use it offline.",
     "download_text": "Download"
   },
-
   "executiveBoard": {
     "title": "Executive Board",
     "subtitle": "Executive board of “Ko‘prikqurilish” Joint-Stock Company",
@@ -772,7 +744,6 @@
   "mamatovOdiljon": "Mamatov Odiljon Abdug‘aprovich",
   "maxamatovZafar": "Maxamatov Zafar Ergashboyevich",
   "download2": "📄 Download file",
-
   "vacancy": {
     "title_name": "Job Description",
     "job_title1": "General Workers",
@@ -903,7 +874,6 @@
         "req5": "Responsibility, analytical thinking, and teamwork skills"
       }
     },
-
     "job6": {
       "company": "Ko'prikqurilishbutlash LLC",
       "title": "Power Engineer (Construction Sites and Production Bases)",
@@ -956,7 +926,6 @@
       },
       "salary": "According to штат schedule"
     },
-
     "modal": {
       "name": "First Name",
       "namePlaceholder": "Enter your first name",
@@ -997,9 +966,10 @@
   "yil_yakuni_2025": "Resolution on the 2025 Year-End Results",
   "biznes_reja_2026": "Business Plan for 2026",
   "audit_xulosasi_2025": "Independent Auditor's Report for 2025",
-
   "kuzatuv_kengashi_raisi": "Chairman of the Supervisory Board",
   "kuzatuv_kengashi_raisi_name": "Sherzod Saidjonovich Khidoyatov",
   "kuzatuv_kengashi_raisi_position": "Minister of Construction and Housing and Communal Services of the Republic of Uzbekistan",
-  "kuzatuv_kengashi_members": "Members of the Supervisory Board"
+  "kuzatuv_kengashi_members": "Members of the Supervisory Board",
+  "new_version_text": "The new version of our website has been launched in test mode!",
+  "new_version_btn": "Go to the new version"
 }
